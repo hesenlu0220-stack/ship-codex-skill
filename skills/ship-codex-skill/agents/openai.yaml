@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill 发布助手"
+  short_description: "只读检查 Skill 结构、发布边界与敏感信息线索"
+  default_prompt: "使用 $ship-codex-skill 只读检查我指定的 Skill，不要打包或联网。"
